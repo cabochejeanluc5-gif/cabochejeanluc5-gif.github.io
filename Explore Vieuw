@@ -1,0 +1,14 @@
+struct ExploreView: View {
+    var body: some View {
+        NavigationView {
+            VStack {
+                Text("Découvre les talents du Nord")
+                    .font(.title2)
+                    .padding()
+                Spacer()
+                // À compléter avec une liste de profils
+            }
+            .navigationTitle("Explorer")
+        }
+    }
+}

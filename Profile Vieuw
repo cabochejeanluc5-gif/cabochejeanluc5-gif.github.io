@@ -1,0 +1,46 @@
+struct ProfileView: View {
+    var body: some View {
+        VStack(alignment: .leading, spacing: 16) {
+            Image(systemName: "person.crop.circle")
+                .resizable()
+                .frame(width: 100, height: 100)
+                .padding()
+            Text("Yanis D. - 17 ans")
+                .font(.title2)
+            Text("Football - Attaquant")
+                .font(.headline)
+            HStack {
+                StatView(label: "Buts", value: "22")
+                StatView(label: "Passes", value: "12")
+            }
+            Button(action: {
+                // Action de contact
+            }) {
+                Text("Contacter le talent")
+                    .frame(maxWidth: .infinity)
+                    .padding()
+                    .background(Color.blue)
+                    .foregroundColor(.white)
+                    .cornerRadius(12)
+            }
+            Spacer()
+        }
+        .padding()
+        .navigationTitle("Profil")
+           }
+}
+
+struct StatView: View {
+    let label: String
+    let value: String
+    var body: some View {
+        VStack {
+            Text(value)
+                .font(.title)
+                .bold()
+            Text(label)
+                .font(.caption)
+        }
+        .frame(maxWidth: .infinity)
+    }
+}
